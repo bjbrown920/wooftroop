@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Woof Troop - Support</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --green: #22c55e;
+      --blue: #38bdf8;
+      --gold: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #86efac;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      color: var(--gold);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    nav a.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--blue);
+      color: #bae6fd;
+    }
+    .card {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      color: #f8fafc;
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.02rem;
+      color: #bae6fd;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 8px; }
+    a { color: var(--blue); }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      background: var(--green);
+      color: #052e16;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      color: #94a3b8;
+      font-size: 0.88rem;
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Official Support</div>
+      <h1>Woof Troop</h1>
+      <p class="subtitle">Dog Action &amp; Puzzle Adventure for iPhone and iPad</p>
+      <nav>
+        <a href="index.html" class="active">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>Need Help?</h2>
+      <p>Have a question, found a bug, or want to share feedback about Woof Troop? Reach out anytime and we will get back to you as soon as possible.</p>
+      <a class="btn" href="mailto:wooftroopsupport@icloud.com?subject=Woof%20Troop%20Support">Email Support</a>
+      <p style="margin-top:12px; font-size:0.9rem;">Direct email: <a href="mailto:wooftroopsupport@icloud.com">wooftroopsupport@icloud.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I play 2-Player Online Co-Op?</h3>
+      <p>Make sure both players are signed into Apple Game Center in iOS Settings &gt; Game Center and are friends on Game Center. Open Woof Troop, tap <strong>Co-Op</strong>, and invite your friend directly from the in-game Friends list.</p>
+
+      <h3>Will my Personal Bests and unlocked worlds transfer to a new device?</h3>
+      <p>Yes. As long as you sign in with the same Apple Game Center account, Woof Troop automatically syncs your per-world High Scores, Fastest Times, Total Play Time, and unlocked worlds when the app launches.</p>
+
+      <h3>I cannot hear game music or sound effects.</h3>
+      <p>Check your iPhone volume buttons and confirm that Mute is not turned on inside the Woof Troop sound toggle in the top bar.</p>
+
+      <h3>Does Woof Troop have ads or in-app purchases?</h3>
+      <p>No. Woof Troop has no ads, no third-party tracking, and no pay-to-win mechanics.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Brandon Brown &middot; <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
