@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
   <title>Woof Troop Privacy Policy</title>
   <style>
     :root {
+      color-scheme: dark;
       --bg: #0f172a;
       --card: #1e293b;
       --border: #334155;
@@ -16,18 +18,23 @@
       --gold: #fbbf24;
     }
     * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
+      background-color: #0f172a;
+    }
+    body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
+      background-image: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
+      background-repeat: no-repeat;
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
+      min-height: 100dvh;
     }
     .wrap {
       max-width: 760px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
+      padding: max(40px, calc(env(safe-area-inset-top, 0px) + 20px)) max(20px, env(safe-area-inset-right, 20px)) max(64px, calc(env(safe-area-inset-bottom, 0px) + 32px)) max(20px, env(safe-area-inset-left, 20px));
     }
     header {
       text-align: center;
@@ -151,7 +158,7 @@
 
     <section class="card">
       <h2>Apple Game Center</h2>
-      <p>Woof Troop uses Apple Game Center to provide optional online co-op matchmaking, friend invites, and leaderboards. Any Game Center profile data, leaderboard scores, or multiplayer connections are processed directly by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>. We do not receive or store your Apple Account credentials or private contact details.</p>
+      <p>Woof Troop uses Apple Game Center to provide optional online co-op matchmaking, friend invites, leaderboards, and personal-best syncing. Any Game Center profile data, leaderboard scores, or co-op connections are processed directly by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>. We do not receive or store your Apple Account credentials or private contact details.</p>
     </section>
 
     <section class="card">
